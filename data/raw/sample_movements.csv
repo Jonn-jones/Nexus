@@ -1,0 +1,4 @@
+movement_id,sample_id,department,arrived_at,departed_at,status,notes
+1,S001,Reception,2026-12-05T02:06:31,2026-12-05T02:06:31,Completed,
+2,S001,Hematology,2026-12-05T02:06:31,,Processing,
+3,S002,Reception,2026-12-05T02:57:59,,Processing,
